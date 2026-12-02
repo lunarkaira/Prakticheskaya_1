@@ -1,0 +1,8 @@
+# Файлы редакторов
+.vscode/
+.idea/
+
+# Временные файлы
+*.log
+.DS_Store
+Thumbs.db
