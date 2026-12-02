@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Информационный портал факультета</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="logo">
+            <img src="images/logo.svg" alt="Логотип IT-Факультета">
+            <h1>IT-Факультет</h1>
+        </div>
+
+        <nav>
+            <a href="#about">О факультете</a>
+            <a href="#directions">Направления</a>
+            <a href="#schedule">Мероприятия</a>
+            <a href="#contact">Контакты</a>
+        </nav>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+
+        <!-- О факультете -->
+        <section id="about" class="about">
+            <h2>Добро пожаловать!</h2>
+            <p>
+                Информационный портал факультета
+                информационных технологий.
+                Здесь вы можете узнать о направлениях
+                обучения и предстоящих мероприятиях.
+            </p>
+
+            <img src="images/cover.svg" alt="Иллюстрация IT-Факультета" class="cover">
+        </section>
+
+        <!-- Направления обучения -->
+        <section id="directions">
+            <h2>Направления обучения</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Программирование</h3>
+                    <p>Изучение языков программирования
+                    и создание приложений.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Веб-разработка</h3>
+                    <p>Создание сайтов и веб-приложений.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Базы данных</h3>
+                    <p>Работа с информацией и системами
+                    хранения данных.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Кибербезопасность</h3>
+                    <p>Защита информации и компьютерных
+                    систем.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Компьютерные сети</h3>
+                    <p>Изучение сетевых технологий
+                    и инфраструктуры.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Искусственный интеллект</h3>
+                    <p>Изучение современных интеллектуальных
+                    технологий.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Таблица мероприятий -->
+        <section id="schedule">
+            <h2>Расписание мероприятий</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Мероприятие</th>
+                        <th>Дата</th>
+                        <th>Участники</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>День открытых дверей</td>
+                        <td>10.09.2026</td>
+                        <td>120</td>
+                    </tr>
+
+                    <tr>
+                        <td>Конкурс проектов</td>
+                        <td>15.09.2026</td>
+                        <td>45</td>
+                    </tr>
+
+                    <tr>
+                        <td>Мастер-класс по HTML</td>
+                        <td>20.09.2026</td>
+                        <td>30</td>
+                    </tr>
+
+                    <tr>
+                        <td>Олимпиада по программированию</td>
+                        <td>25.09.2026</td>
+                        <td>60</td>
+                    </tr>
+
+                    <tr>
+                        <td>Выставка IT-проектов</td>
+                        <td>30.09.2026</td>
+                        <td>80</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Форма обратной связи -->
+        <section id="contact">
+            <h2>Обратная связь</h2>
+
+            <form>
+                <label for="name">Ваше имя:</label>
+                <input type="text" id="name"
+                    required minlength="2">
+
+                <label for="email">Электронная почта:</label>
+                <input type="email" id="email"
+                    required>
+
+                <label for="course">Ваш курс:</label>
+                <select id="course" required>
+                    <option value="">Выберите курс</option>
+                    <option>1 курс</option>
+                    <option>2 курс</option>
+                    <option>3 курс</option>
+                    <option>4 курс</option>
+                </select>
+
+                <label for="message">Сообщение:</label>
+                <textarea id="message"
+                    maxlength="500"></textarea>
+
+                <button type="submit">Отправить</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <p>© 2026 Информационный портал IT-факультета</p>
+    </footer>
+
+</body>
+</html>

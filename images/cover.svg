@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300">
+  <rect width="800" height="300" rx="24" fill="#1b2b59"/>
+  <circle cx="650" cy="145" r="105" fill="#315efb"/>
+  <circle cx="650" cy="145" r="65" fill="#ffffff" opacity="0.15"/>
+  <path d="M80 90h270v18H80zM80 125h190v12H80zM80 160h230v12H80z" fill="#ffffff"/>
+  <text x="80" y="225" font-family="Arial" font-size="24" fill="#ffffff">IT-Факультет</text>
+  <path d="M590 145l40 40 80-90" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

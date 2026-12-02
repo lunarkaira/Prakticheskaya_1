@@ -1,0 +1,21 @@
+
+{
+    "navigation": [
+        {
+            "title": "О факультете",
+            "link": "#about"
+        },
+        {
+            "title": "Направления",
+            "link": "#directions"
+        },
+        {
+            "title": "Мероприятия",
+            "link": "#schedule"
+        },
+        {
+            "title": "Контакты",
+            "link": "#contact"
+        }
+    ]
+}
